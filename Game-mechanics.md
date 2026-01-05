@@ -1,0 +1,1 @@
+acceleration: snelheid bouwt over tijd op tot een max speed. deccelleration: snelheid bouwt langzaam af als je gas loslaat, wordt versneld door achteruit te gaan. timer: houdt de tijd bij. lapcounter: houdt de laps bij. collision: het raken van verschillende objecten heeft gevolgen. vetraging en versnelling bij goede en foute antwoorden. sturen.
