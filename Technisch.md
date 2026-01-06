@@ -1,0 +1,1 @@
+de programmeertaal is typescript. we werken vanuit vsc. 
