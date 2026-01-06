@@ -1,0 +1,1 @@
+we hebben 4 onderwerpen: woordenschat, werkwoordsoorten, spelling en leestekens. tijdens het spel wordt je getoets door middel van meerkeuze vragen. er is een speciaal stuk (pitstop) voor open vragen. ook zijn er verschillende moeilijkheden.
