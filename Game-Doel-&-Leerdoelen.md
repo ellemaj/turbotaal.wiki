@@ -1,1 +1,3 @@
-fdskybbhlvfdshlja
+# Game Doel
+
+# Leerdoelen
