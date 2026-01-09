@@ -1,1 +1,0 @@
-Het doel is om zo snel mogelijk Laps te voltooien, dit doe je door vragen correct te beantwoorden en niet te crashen. Tijdens elk spel verzamel je turbotokens, hiermee kan je skins kopen.
