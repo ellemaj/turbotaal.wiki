@@ -27,7 +27,7 @@ TurboTaal is ontwikkeld met behulp van:
 - Git & GitHub
 - GitHub Wiki voor documentatie
 - Tiled
-- https://www.pixilart.com
+- Pixilart.com
 
 ## Onderwijscontext
 
