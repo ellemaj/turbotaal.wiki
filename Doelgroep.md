@@ -9,6 +9,7 @@ Leerlingen in groep 6:
 - Leren steeds complexere spellingsregels
 - Moeten taalregels sneller kunnen toepassen
 - Zijn gevoelig voor motivatie door spel en competitie
+
 TurboTaal speelt hierop in door taaltraining te koppelen aan directe beloning in de vorm van snelheid en voortgang in het spel.
 
 ## Waarom een racegame voor deze doelgroep?
