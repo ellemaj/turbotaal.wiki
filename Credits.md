@@ -32,4 +32,4 @@ TurboTaal is ontwikkeld met behulp van:
 Dit project is ontwikkeld in het kader van een onderwijsopdracht waarin game design, programmeren en leerkunst samenkomen. TurboTaal is ontworpen als proof-of-concept voor het inzetten van games binnen taalonderwijs.
 
 ## Dankwoord
-Dank aan alle testers, docenten en medestudenten die feedback hebben gegeven en hebben geholpen TurboTaal te verbeteren.
+Dank aan alle testers, docenten en medestudenten die feedback hebben gegeven en hebben geholpen TurboTaal te verbeteren! ❤️ 
