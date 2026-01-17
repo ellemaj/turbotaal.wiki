@@ -1,7 +1,7 @@
 # Tracks
 
 ### Het Verkleincircuit
-### <img width="405" height="269" alt="racetrack1" src="https://github.com/user-attachments/assets/4c10b0ac-5ae5-4f6f-ab79-0ff2fc3688eb" />
+### Het gyhoeohse <img width="405" height="269" alt="racetrack1" src="https://github.com/user-attachments/assets/4c10b0ac-5ae5-4f6f-ab79-0ff2fc3688eb" />
 
 
 ### WerkWoordenWeg
