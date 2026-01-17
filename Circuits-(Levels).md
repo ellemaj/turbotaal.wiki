@@ -26,8 +26,19 @@ De leerfocus is dat spelers oefenen met:
 - Tegenwoordige tijd
 - Verleden tijd
 - Voltooid deelwoord
+- Stam + t en persoonsvormen
 
-Stam + t en persoonsvormen
+Dit circuit helpt spelers om werkwoorden te koppelen aan de correcte tijd door herhaling onder tijdsdruk.
 
 ### Spelling Circuit
 <img width="405" height="269" alt="racetrack3" src="https://github.com/user-attachments/assets/1fbb7e20-72d0-490d-a2a3-459b276c1047" />
+
+Het Spelling Circuit richt zich op algemene spelling. Dit circuit combineert verschillende spellingcategorieën in één race.
+
+De leerfocus is dat spelers oefenen met:
+- Moeilijke klankwoorden
+- Meervoudsvormen
+- Leenwoorden
+- Veelgemaakte spelfouten
+
+Dit circuit helpt spelers om spelling van diverse woorden te onthouden door herhaling onder tijdsdruk.
