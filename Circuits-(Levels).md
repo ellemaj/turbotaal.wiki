@@ -1,4 +1,7 @@
 # Tracks
+In TurboTaal racen spelers over verschillende circuits, waarbij elk circuit is gekoppeld aan een specifiek taaldomein. Op deze manier wordt leren geïntegreerd in de gameplay: elke race staat in het teken van een ander taalonderwerp.
+
+De circuits zijn zo ontworpen dat ze niet alleen visueel verschillen, maar ook qua moeilijkheid en vraagtype aansluiten bij het leerdoel.
 
 ### Het Verkleincircuit
 <img width="405" height="269" alt="racetrack1" src="https://github.com/user-attachments/assets/4c10b0ac-5ae5-4f6f-ab79-0ff2fc3688eb" />
