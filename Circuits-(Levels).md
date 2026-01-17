@@ -5,6 +5,17 @@ De circuits zijn zo ontworpen dat ze niet alleen visueel verschillen, maar ook q
 
 ### Het Verkleincircuit
 <img width="405" height="269" alt="racetrack1" src="https://github.com/user-attachments/assets/4c10b0ac-5ae5-4f6f-ab79-0ff2fc3688eb" />
+Het Verkleincircuit richt zich volledig op verkleinwoorden. Tijdens deze race krijgen spelers vragen over de juiste verkleinvorm van zelfstandige naamwoorden.
+
+Leerfocus
+
+Spelers oefenen met:
+
+-je, -tje, -pje, -etje, -kje
+
+Klankveranderingen bij verkleinwoorden
+
+Herkennen van uitzonderingen
 
 
 ### WerkWoordenWeg
