@@ -3,7 +3,7 @@ In TurboTaal racen spelers over verschillende circuits, waarbij elk circuit is g
 
 De circuits zijn zo ontworpen dat ze niet alleen visueel verschillen, maar ook qua moeilijkheid en vraagtype aansluiten bij het leerdoel.
 
-De circuits hebben allemaal wel dezelfde spelwerking, namelijk dat je door het goede antoowrd heen moet rijden. Er staan op de baan 3 dozen met '1', '2' en '3'. In het midden van het scherm staat de vraag met de anwtoorden waar je uit moet kiezen en doorheen moet rijden.
+De circuits hebben allemaal wel dezelfde spelwerking, namelijk dat je door het goede antwoord heen moet rijden. Er staan op de baan 3 dozen met '1', '2' en '3'. In het midden van het scherm staat de vraag met de anwtoorden waar je uit moet kiezen en doorheen moet rijden.
 
 ### Het Verkleincircuit
 <img width="405" height="269" alt="racetrack1" src="https://github.com/user-attachments/assets/4c10b0ac-5ae5-4f6f-ab79-0ff2fc3688eb" />
