@@ -1,7 +1,7 @@
 # Tracks
 
-### ## Het Verkleincircuit
+### Het Verkleincircuit
 
-## WerkWoordenWeg
+### WerkWoordenWeg
 
-## Spelling Circuit
+### Spelling Circuit
