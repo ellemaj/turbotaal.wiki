@@ -2,24 +2,24 @@ TurboTaal​‍​‌‍​‍‌ is het resultaat van een gedeelde passie voor 
 
 # De Clashers
 ### Luuk
-- ef
+- 19 commits, 498 ++, 92 --
 - wrf
 - op
 
 ### Elmar
-- s
+- 75 commits, 7.817 ++, 2.417 --
 - e
 - x
 
 ### Matthijs
-- h
+- 13 commits, 598 ++, 220 --
 - o
 - i
 
 ### Wout
-- pluh
-- pluh
-- pluh
+- 14 commits, 2.284 ++, 990 --
+- Collisions voor de maps en 'anticheat' voor laps (grootste ding)
+- Maps gemaakt m.b.v. van deze tileset: https://www.kenney.nl/assets/road-textures
 
 ## Tools & Technologie
 TurboTaal is ontwikkeld met behulp van:
