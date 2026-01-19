@@ -2,14 +2,14 @@ TurboTaal​‍​‌‍​‍‌ is het resultaat van een gedeelde passie voor 
 
 # De Clashers
 ### Luuk
-- 19 commits, 498 ++, 92 --
+- 24 commits, 580 ++, 366 --
 - Pitstop & carHealth gemaakt
 - Startscherm gemaakt
 - Tutorial gevuld
 - Vragen gemaakt
 
 ### Elmar
-- 75 commits, 7.817 ++, 2.417 --
+- 80 commits, 8167 ++, 2.473 --
 - Scene-structuur gemaakt en veel rondom de Scenes gewerkt
 - Gewerkt aan de UI
 - TurboTaal Development Board bijgehouden met alle issues
