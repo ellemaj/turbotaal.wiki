@@ -1,17 +1,17 @@
 # Playtesting & Feedback
 Wij hebben verschillende keren onze game gespeeld, en laten spelen om zo feedback te kunnen ontvangen over TurboTaal. Vaak konden we zelf verschillende bugs opmerken, en tijdens de demo's op de basisschool kwamen er veel positieve geluiden.
 
-# 7 november 2025 (1e meetup PABO studenten)
+# 1e ontmoeting PABO studenten _(07-11-2025)_
 Tijdens onze eerste ontmoeting met de PABO studenten hebben we samen gebrainstormed over onze game, en wat er allemaal in moest komen. 
 Al snel kwamen we uit op een racegame; en het idee was al direct om de spelers door de goede antwoorden heen te laten rijden. Veel van de core-game mechanics hebben we toen al bedacht; o.a. het kopen van skins. Ook de naam TurboTaal is toen al ontstaan! Dit hebben wij verwerkt tot een mooie poster.
 
 <img width="325" height="459" alt="OOP poster-1" src="https://github.com/user-attachments/assets/90ad8134-9569-4f8c-8a55-ac11a627be54" />
 
-# 11 november 2025
+# Posterpresentaties _(11-11-2025)_
 Op 11 november hadden we de kans om onze poster te presenteren, en hier feedback op te krijgen.
 Veel van deze feedback was uiterst positief, enkel een paar kleine verbeterpunten zoals het duidelijker maken van 'verhaal' in de game. Ook was het toen (zowel voor onze medestudenten als onszelf) nog niet helemaal duidelijk hoe we de vragen precies gaan implementeren.
 
-# 13 november 2025 (Papieren prototype fair)
+# Papieren-prototype fair _(13-11-2025)_
 In de afgelopen week hadden we veel met elkaar gebrainstormed, en is het van een MarioKart-achtige game, naar een Subway Surfers-achtige game gegaan, totdat we uitkwamen op het concept wat we nu hebben uitgewerkt tot TurboTaal. Omdat we in de eerste versie van ons papieren prototype nog geen rondje hadden als racebaan, was een van de meest genoemde opmerkingen: "Ik zou de racebaan een rondje maken"... De volgende feedback punten waren o.a. dit:
 * Begrijpend lezen toevoegen in de vraagsoorten
 * Een kleine samenvatting geven aan het einde van elke race
@@ -22,7 +22,7 @@ De meeste van deze feedbackpunten hebben wij meegenomen, en verwerkt in onze gam
 
 <img width="468.25" height="351" alt="TTpaperPrototype" src="https://github.com/user-attachments/assets/bbaf3ae0-f11a-4c9d-809f-ccbc9b932c7c" />
 
-# 21 november 2025
+# 1e schooldemo _(21-11-2025)_
 Op 21 november hebben wij onze eerste demo gehad op de basisschool! We hadden die dag ons papieren prototype weer mee (dit keer versie 2, wél met een ronde racetrack). Er kwamen 4 groepen kinderen ons prototype spelen en dit was hun feedback: 
 * Betere spellingscontrole (we hadden nog wat foute vragen in de demo staan)
 * Leuker beginscherm, meer kleur in de game
@@ -33,7 +33,7 @@ Op 21 november hebben wij onze eerste demo gehad op de basisschool! We hadden di
 * Zet poppetjes in de auto's.
 Hoewel veel van deze feedback (volgens ons) vrij logisch was, was het toch fijn dat we er ook nog even op werden gewezen door de kinderen, en daardoor weten we ook waar ze op letten bij het spelen van de game.
 
-# 3 december 2025 (2e meetup PABO studenten)
+# 2e ontmoeting PABO studenten _(03-12-2025)_
 3 december hadden wij onze demo met ons papieren prototype voor de PABO studenten, en over het algemeen was hun feedback erg positief. Wel hadden ze een paar kleine aandachtspunten; waaronder de volgende:
 * Alles in het Nederlands maken - op dit moment hadden we nog Engels en Nederlands door elkaar
 * Garage maken waarin je skins kan veranderen
@@ -46,7 +46,7 @@ Hoewel veel van deze feedback (volgens ons) vrij logisch was, was het toch fijn 
 Het was erg fijn om ook van de PABO studenten feedback te krijgen op onze game. Zij zitten eens stuk meer in de belevingswereld van onze doelgroep, en kunnen ons een stuk verder helpen met hun mening. We hebben dan ook zeker veel van hun feedback verwerkt in TurboTaal! 
 Ook gaven de PABO studenten aan dat wij een van de weinige groepjes waren die onze game al zo goed hadden uitgedacht - ze vonden het oprecht leuk om te spelen.
 
-# 12 december 2025
+# 2e schoolbezoek _(12-12-2025)_
 12 december stond het tweede schoolbezoek gepland met een demo van TurboTaal. Dit keer de eerste digitale versie! Vanwege de deadline die er aan zat te komen hebben we last-minute besloten om een andere (versimpelde) versie van de game te maken speciaal voor het schoolbezoek. In deze versie hebben we wel de core-mechanics verwerkt: het beantwoorden van vragen tijdens het racen geeft je snelheidsboosts. Echter hadden we alleen een basic baan, niet ingezoomd met een camera die de auto volgt, en was dat het enige scherm wat we hadden in de game. Hoewel we dus een heel groot gedeelte van de game nog niet hadden gemaakt, en het eigenlijk een heel saai spel was, was de feedback erg positief! Door het zelf bijhouden van de rondetijden werden de leerlingen erg fanatiek. We hebben hun feedback, en de opmerkingen die we zelf hebben na deze demo wederom op een rijtje gezet:
 * Geef de goede antwoorden na het fout beantwoorden van een vraag
 * Laat je persoonlijke highscore ergens zien; nu moet je het nog handmatig bijhouden
