@@ -23,4 +23,3 @@ De game bestaat uit vier hoofdlagen:
 Deze lagen communiceren met elkaar via objecten en methodes.
 
 
-// hier klopt nog niet veel van, verander dit!!!
