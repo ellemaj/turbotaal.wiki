@@ -28,7 +28,7 @@ De leerfocus is dat spelers oefenen met:
 - Voltooid deelwoord
 - Stam + t en persoonsvormen
 
-Dit circuit helpt spelers om werkwoorden te koppelen aan de correcte tijd door herhaling onder tijdsdruk.
+Dit circuit helpt spelers de juiste vorm van werkwoorden te herkennen. Omdat het een andere baan is dan baan 1, wordt het racen niet geautomatiseerd en blijft de speler aandachtig en oplettend.
 
 ### Spelling Circuit
 <img width="405" height="269" alt="racetrack3" src="https://github.com/user-attachments/assets/1fbb7e20-72d0-490d-a2a3-459b276c1047" />
