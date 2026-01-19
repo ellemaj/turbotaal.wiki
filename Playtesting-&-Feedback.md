@@ -56,3 +56,4 @@ Ook gaven de PABO studenten aan dat wij een van de weinige groepjes waren die on
 * Zorg dat er een betere motivatie zit achter het beantwoorden van vragen; het is nu nog te verleidelijk om te racen zonder vragen te beantwoorden.
 
 Veel van deze feedback zijn functionaliteiten die wij zelf al van plan waren toe te voegen; maar dit gaf absoluut een vertrouwensboost omdat blijkt dat de kinderen dit dus ook belangrijk vinden! Wederom hebben we veel van deze feedback verwerkt.
+![20251212_100949](https://github.com/user-attachments/assets/f908b591-b3cb-4d4d-9b0f-9737f5d04b23)
