@@ -46,4 +46,12 @@ Het was erg fijn om ook van de PABO studenten feedback te krijgen op onze game. 
 Ook gaven de PABO studenten aan dat wij een van de weinige groepjes waren die onze game al zo goed hadden uitgedacht - ze vonden het oprecht leuk om te spelen.
 
 # 12 december 2025
+12 december stond het tweede schoolbezoek gepland met een demo van TurboTaal. Dit keer de eerste digitale versie! Vanwege de deadline die er aan zat te komen hebben we last-minute besloten om een andere (versimpelde) versie van de game te maken speciaal voor het schoolbezoek. In deze versie hebben we wel de core-mechanics verwerkt: het beantwoorden van vragen tijdens het racen geeft je snelheidsboosts. Echter hadden we alleen een basic baan, niet ingezoomd met een camera die de auto volgt, en was dat het enige scherm wat we hadden in de game. Hoewel we dus een heel groot gedeelte van de game nog niet hadden gemaakt, en het eigenlijk een heel saai spel was, was de feedback erg positief! Door het zelf bijhouden van de rondetijden werden de leerlingen erg fanatiek. We hebben hun feedback, en de opmerkingen die we zelf hebben na deze demo wederom op een rijtje gezet:
+* Geef de goede antwoorden na het fout beantwoorden van een vraag
+* Laat je persoonlijke highscore ergens zien; nu moet je het nog handmatig bijhouden
+* Laat duidelijk zien wanneer het spel klaar is
+* De speler moet niet meer uit het scherm kunnen rijden
+* Voeg obstakels (bijvoorbeeld een modderpoel) toe die je moet ontwijken
+* Zorg dat er een betere motivatie zit achter het beantwoorden van vragen; het is nu nog te verleidelijk om te racen zonder vragen te beantwoorden.
 
+Veel van deze feedback zijn functionaliteiten die wij zelf al van plan waren toe te voegen; maar dit gaf absoluut een vertrouwensboost omdat blijkt dat de kinderen dit dus ook belangrijk vinden! Wederom hebben we veel van deze feedback verwerkt.
