@@ -58,3 +58,6 @@ Ook gaven de PABO studenten aan dat wij een van de weinige groepjes waren die on
 Veel van deze feedback zijn functionaliteiten die wij zelf al van plan waren toe te voegen; maar dit gaf absoluut een vertrouwensboost omdat blijkt dat de kinderen dit dus ook belangrijk vinden! Wederom hebben we veel van deze feedback verwerkt.
 
 <img width="469.75" height="352.25" alt="Schooldemo 2" src="https://github.com/user-attachments/assets/953d2c41-ad09-4212-ab05-19df4a5e3a33" />
+
+Ook tijdens de wekelijkse standups en demo's met onze TA en projectbegeleider hebben wij zo nu en dan feedback ontvangen.
+Deze feedback hebben wij altijd aangenomen en vrijwel direct verwerkt, of met een goede onderbouwing besloten om dit niet te doen.
