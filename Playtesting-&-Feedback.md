@@ -4,7 +4,6 @@ Wij hebben verschillende keren onze game gespeeld, en laten spelen om zo feedbac
 # 7 november 2025 (1e meetup PABO studenten)
 Tijdens onze eerste ontmoeting met de PABO studenten hebben we samen gebrainstormed over onze game, en wat er allemaal in moest komen. 
 Al snel kwamen we uit op een racegame; en het idee was al direct om de spelers door de goede antwoorden heen te laten rijden. Veel van de core-game mechanics hebben we toen al bedacht; o.a. het kopen van skins. Ook de naam TurboTaal is toen al ontstaan! Dit hebben wij verwerkt tot een mooie poster.
-
 <img width="325" height="459" alt="OOP poster-1" src="https://github.com/user-attachments/assets/90ad8134-9569-4f8c-8a55-ac11a627be54" />
 
 # 11 november 2025
@@ -56,4 +55,4 @@ Ook gaven de PABO studenten aan dat wij een van de weinige groepjes waren die on
 * Zorg dat er een betere motivatie zit achter het beantwoorden van vragen; het is nu nog te verleidelijk om te racen zonder vragen te beantwoorden.
 
 Veel van deze feedback zijn functionaliteiten die wij zelf al van plan waren toe te voegen; maar dit gaf absoluut een vertrouwensboost omdat blijkt dat de kinderen dit dus ook belangrijk vinden! Wederom hebben we veel van deze feedback verwerkt.
-![20251212_100949](https://github.com/user-attachments/assets/f908b591-b3cb-4d4d-9b0f-9737f5d04b23)
+<img width="325" height="459" alt="Schooldemo 2" src="https://github.com/user-attachments/assets/f908b591-b3cb-4d4d-9b0f-9737f5d04b23" />
