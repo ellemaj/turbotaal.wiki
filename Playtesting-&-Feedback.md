@@ -20,7 +20,7 @@ In de afgelopen week hadden we veel met elkaar gebrainstormed, en is het van een
 * Pitstop terugbrengen naar 3 vragen. Heb je ze fout, dan gewoon door naar de volgende i.p.v. bij dezelfde blijven hangen
 De meeste van deze feedbackpunten hebben wij meegenomen, en verwerkt in onze game, maar sommige ook bewust niet. Bijvoorbeeld punt 1; begrijpend lezen toevoegen hebben wij overwogen, maar vanwege het tijdsdruk-element in onze game hebben wij besloten dat lange teksten lezen niet bij TurboTaal past.
 
-// wout foto invoegen
+<img width="468.25" height="351" alt="TTpaperPrototype" src="https://github.com/user-attachments/assets/bbaf3ae0-f11a-4c9d-809f-ccbc9b932c7c" />
 
 # 21 november 2025
 Op 21 november hebben wij onze eerste demo gehad op de basisschool! We hadden die dag ons papieren prototype weer mee (dit keer versie 2, wél met een ronde racetrack). Er kwamen 4 groepen kinderen ons prototype spelen en dit was hun feedback: 
