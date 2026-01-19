@@ -22,4 +22,28 @@ De meeste van deze feedbackpunten hebben wij meegenomen, en verwerkt in onze gam
 // wout foto invoegen
 
 # 21 november 2025
-Op 21 november hebben wij onze eerste demo gehad op de basisschool! We hadden die dag ons papieren prototype weer mee (dit keer versie 2, wél met een ronde racetrack). 
+Op 21 november hebben wij onze eerste demo gehad op de basisschool! We hadden die dag ons papieren prototype weer mee (dit keer versie 2, wél met een ronde racetrack). Er kwamen 4 groepen kinderen ons prototype spelen en dit was hun feedback: 
+* Betere spellingscontrole (we hadden nog wat foute vragen in de demo staan)
+* Leuker beginscherm, meer kleur in de game
+* Meer skins maken
+* 67-auto moet 67 coins (nu TurboTokens) kosten
+* Je moet kunnen racen tegen tegenstanders
+* Maak een eindeloos level
+* Zet poppetjes in de auto's.
+Hoewel veel van deze feedback (volgens ons) vrij logisch was, was het toch fijn dat we er ook nog even op werden gewezen door de kinderen, en daardoor weten we ook waar ze op letten bij het spelen van de game.
+
+# 3 december 2025 (2e meetup PABO studenten)
+3 december hadden wij onze demo met ons papieren prototype voor de PABO studenten, en over het algemeen was hun feedback erg positief. Wel hadden ze een paar kleine aandachtspunten; waaronder de volgende:
+* Alles in het Nederlands maken - op dit moment hadden we nog Engels en Nederlands door elkaar
+* Garage maken waarin je skins kan veranderen
+* 67-auto er in houden, als het kan meer references maken naar huidige memes
+* Meer open vragen
+* Maak een baan met als onderwerp werkwoordspelling
+* Duidelijke antwoorden, geen tot weinig valkuilen
+* Uitleg in kleine stukjes opdelen
+* Goed checken of het correcte vragen en antwoorden zijn
+Het was erg fijn om ook van de PABO studenten feedback te krijgen op onze game. Zij zitten eens stuk meer in de belevingswereld van onze doelgroep, en kunnen ons een stuk verder helpen met hun mening. We hebben dan ook zeker veel van hun feedback verwerkt in TurboTaal! 
+Ook gaven de PABO studenten aan dat wij een van de weinige groepjes waren die onze game al zo goed hadden uitgedacht - ze vonden het oprecht leuk om te spelen.
+
+# 12 december 2025
+
