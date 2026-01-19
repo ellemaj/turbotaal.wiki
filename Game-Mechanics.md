@@ -10,7 +10,7 @@ Als er 5 rondes gereden zijn, eindigt het spel en kan de speler een nieuwe raceb
 
 2: Gezondheid en pitstop
 
- Als de auto buiten de baan rijdt, gaat de gezondheid naar beneden. Als deze onder een bepaald niveau is, moet de speler naar de pitstop, waar hij quickfire vragen beantwoordt. Als er 3 vragen goed beantwoord zijn, is de gezondheid weer 100% en kan de auto verder racen. 
+ Als de auto buiten de baan rijdt, gaat de gezondheid naar beneden. Als deze onder een bepaald niveau is, moet de speler naar de pitstop, waar hij quickfire vragen beantwoordt. Als er 3 vragen goed beantwoord zijn, is de gezondheid weer 100% en kan de auto verder racen. Er is een prikkel om dit zo snel mogelijk te doen, want de timer blijft gewoon doorlopen tijdens de pitstop.
 
 3: Camera en overige mechanics
 
