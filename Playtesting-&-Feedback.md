@@ -18,3 +18,8 @@ In de afgelopen week hadden we veel met elkaar gebrainstormed, en is het van een
 * Race-achtergrond wat aankleden, is nu nog kaal
 * Pitstop terugbrengen naar 3 vragen. Heb je ze fout, dan gewoon door naar de volgende i.p.v. bij dezelfde blijven hangen
 De meeste van deze feedbackpunten hebben wij meegenomen, en verwerkt in onze game, maar sommige ook bewust niet. Bijvoorbeeld punt 1; begrijpend lezen toevoegen hebben wij overwogen, maar vanwege het tijdsdruk-element in onze game hebben wij besloten dat lange teksten lezen niet bij TurboTaal past.
+
+// wout foto invoegen
+
+# 21 november 2025
+Op 21 november hebben wij onze eerste demo gehad op de basisschool! We hadden die dag ons papieren prototype weer mee (dit keer versie 2, wél met een ronde racetrack). 
