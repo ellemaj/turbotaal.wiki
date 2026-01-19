@@ -10,7 +10,8 @@ TurboTaal​‍​‌‍​‍‌ is het resultaat van een gedeelde passie voor 
 
 ### Elmar _TurboScener_
 - 88 commits, 8.417 ++, 2.806 --
-- Scene-structuur gemaakt en veel rondom de Scenes gewerkt
+- De basis scene-structuur gemaakt
+- Losse scenes gemaakt (o.a. Finish, Garage, Shop)
 - Gewerkt aan de UI
 - TurboTaal Development Board bijgehouden met alle issues
 
