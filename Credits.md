@@ -1,26 +1,26 @@
 TurboTaal​‍​‌‍​‍‌ is het resultaat van een gedeelde passie voor games. Wij hebben iets gemaakt wat wij in groep 6 ook zouden willen spelen. Elk teamlid heeft met zijn eigen expertise bijgedragen aan dit project. Samen hebben wij een game gemaakt die leren en gamen combineert in een snelle en uitdagende ​‍​‌‍​‍‌game.
 
 # De Clashers
-### Luuk
+### Luuk _TurboPitstopper_
 - 24 commits, 580 ++, 366 --
 - Pitstop & carHealth gemaakt
 - Startscherm gemaakt
 - Tutorial gevuld
 - Vragen gemaakt
 
-### Elmar
-- 80 commits, 8167 ++, 2.473 --
+### Elmar _TurboScener_
+- 88 commits, 8.417 ++, 2.806 --
 - Scene-structuur gemaakt en veel rondom de Scenes gewerkt
 - Gewerkt aan de UI
 - TurboTaal Development Board bijgehouden met alle issues
 
-### Matthijs
-- 13 commits, 598 ++, 220 --
+### Matthijs _TurboVraag bedenker_
+- 17 commits, 1.240 ++, 279 --
 - Eerste versie van de auto gemaakt
 - Vragen toegevoegd
 
-### Wout
-- 14 commits, 2.284 ++, 990 --
+### Wout _TurboRacetrack-maker_
+- 16 commits, 2.400 ++, 1.109 --
 - Collisions voor de maps en 'anticheat' voor laps (grootste ding)
 - Maps gemaakt m.b.v. van deze tileset: https://www.kenney.nl/assets/road-textures
 
