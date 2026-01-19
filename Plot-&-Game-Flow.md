@@ -4,3 +4,9 @@ TurboTaal is geen story-game; er zit geen verhaal in om de speler te trekken. De
 Op het startscherm kan je de tutorial aanroepen van Cheeta de Cheeta en Walter, en hierin leggen ze stap voor stap uit wat je moet doen en hoe TurboTaal werkt!
 
 # Game Flow
+De speler begint in het startscherm, vanwaar je naar de tutorial, shop, garage of naar de trackselection kunt. Vanuit elke scene kun je door esc te drukken naar een pauzemenu, en weer terug naar het startscherm.
+
+In de tutorial kun je de tutorial doorlopen om daarna weer terug te gaan naar het startscherm.
+In de shop kun je kiezen tussen de skins(de garagescene) of de powerups, waar nog aan gewerkt wordt. In de garage kun je je skin selecteren.
+Vanuit trackselection kun je kiezen welke race je wilt spelen. Als de race klaar is, kun je kiezen of je de race opnieuw wilt doen, een andere race wilt spelen of naar het startscherm. Ook krijg je te zien welke beloningen je hebt verdiend. Tijdens het racen kan de flow onderbroken worden door de pitstop, die voltooid moet worden om door te kunnen racen. 
+
