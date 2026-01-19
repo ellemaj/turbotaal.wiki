@@ -1,3 +1,20 @@
-# Playtesting
+# Playtesting & Feedback
+Wij hebben verschillende keren onze game gespeeld, en laten spelen om zo feedback te kunnen ontvangen over TurboTaal. Vaak konden we zelf verschillende bugs opmerken, en tijdens de demo's op de basisschool kwamen er veel positieve geluiden.
 
-# Feedback
+# 7 november 2025 (1e meetup PABO studenten)
+Tijdens onze eerste ontmoeting met de PABO studenten hebben we samen gebrainstormed over onze game, en wat er allemaal in moest komen. 
+Al snel kwamen we uit op een racegame; en het idee was al direct om de spelers door de goede antwoorden heen te laten rijden. Veel van de core-game mechanics hebben we toen al bedacht; o.a. het kopen van skins. Ook de naam TurboTaal is toen al ontstaan! Dit hebben wij verwerkt tot een mooie poster.
+// Wout poster invoegen !!
+
+# 11 november 2025
+Op 11 november hadden we de kans om onze poster te presenteren, en hier feedback op te krijgen.
+Veel van deze feedback was uiterst positief, enkel een paar kleine verbeterpunten zoals het duidelijker maken van 'verhaal' in de game. Ook was het toen (zowel voor onze medestudenten als onszelf) nog niet helemaal duidelijk hoe we de vragen precies gaan implementeren.
+
+# 13 november 2025 (Papieren prototype fair)
+In de afgelopen week hadden we veel met elkaar gebrainstormed, en is het van een MarioKart-achtige game, naar een Subway Surfers-achtige game gegaan, totdat we uitkwamen op het concept wat we nu hebben uitgewerkt tot TurboTaal. Omdat we in de eerste versie van ons papieren prototype nog geen rondje hadden als racebaan, was een van de meest genoemde opmerkingen: "Ik zou de racebaan een rondje maken"... De volgende feedback punten waren o.a. dit:
+* Begrijpend lezen toevoegen in de vraagsoorten
+* Een kleine samenvatting geven aan het einde van elke race
+* Vragen van te voren uitspreiden over de baan
+* Race-achtergrond wat aankleden, is nu nog kaal
+* Pitstop terugbrengen naar 3 vragen. Heb je ze fout, dan gewoon door naar de volgende i.p.v. bij dezelfde blijven hangen
+De meeste van deze feedbackpunten hebben wij meegenomen, en verwerkt in onze game, maar sommige ook bewust niet. Bijvoorbeeld punt 1; begrijpend lezen toevoegen hebben wij overwogen, maar vanwege het tijdsdruk-element in onze game hebben wij besloten dat lange teksten lezen niet bij TurboTaal past.
