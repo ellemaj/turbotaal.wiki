@@ -16,7 +16,7 @@ Door de tijdsdruk trainen spelers om sneller correcte taalkeuzes te maken. Zoals
 
 ### Versterken van zelfcorrectie
 Fouten leiden tot vertraging, waardoor spelers bewust worden van hun taalfouten en gemotiveerd raken om deze te verbeteren. Omdat de volgende baan (en dus het volgende taalonderwerp) pas wordt ontgrendeld bij een bepaald aantal TurboCups, zijn de spelers verplicht om het onderwerp meer te oefenen als ze teveel fouten maken.
-Als ze een fout antwoord invullen krijgen ze het goede antwoord niet te zien, maar er is een kans dat ze de vraag later in de race opnieuw krijgen, zodat we ze nog een keer laten nadenken over welke van de twee andere opties goed is. Dit zorgt ervoor dat de spelers niet lui worden, en de vragen fout maken zodat ze de volgende race alles in 1 keer goed kunnen doen.
+Als ze een fout antwoord invullen (doorheen rijden dus :)) krijgt de speler direct feedback door verschillende dingen; de auto gaat voor +/- 2 seconden langzamer rijden, je krijgt boven de vraag in beeld 'Fout', en je krijgt onder de vraag het juiste antwoord te zien.
 
 ### Verbeteren van concentratie
 Spelers moeten focus houden op zowel de vraag als de race, wat de cognitieve belasting verhoogt en het leerproces verdiept. Als dit lastig is wordt de speler niet direct heel heftig gestraft, maar als de speler langdurig van de baan af rijdt, of veel foute antwoorden geeft wordt de speler door middel van de pitstop 'gestraft' omdat dit extra tijd kost.
