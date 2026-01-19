@@ -4,7 +4,8 @@ Wij hebben verschillende keren onze game gespeeld, en laten spelen om zo feedbac
 # 7 november 2025 (1e meetup PABO studenten)
 Tijdens onze eerste ontmoeting met de PABO studenten hebben we samen gebrainstormed over onze game, en wat er allemaal in moest komen. 
 Al snel kwamen we uit op een racegame; en het idee was al direct om de spelers door de goede antwoorden heen te laten rijden. Veel van de core-game mechanics hebben we toen al bedacht; o.a. het kopen van skins. Ook de naam TurboTaal is toen al ontstaan! Dit hebben wij verwerkt tot een mooie poster.
-// Wout poster invoegen !!
+
+<img width="325" height="459" alt="OOP poster-1" src="https://github.com/user-attachments/assets/90ad8134-9569-4f8c-8a55-ac11a627be54" />
 
 # 11 november 2025
 Op 11 november hadden we de kans om onze poster te presenteren, en hier feedback op te krijgen.
