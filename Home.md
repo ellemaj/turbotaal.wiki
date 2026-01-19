@@ -6,10 +6,10 @@ Maak je klaar om te racen, te leren en records te breken. In TurboTaal telt elke
 <img width="889" height="492" alt="logo" src="https://github.com/user-attachments/assets/7669aa3a-78d4-473f-b6e3-8ddf2570381c" />
 
 ## De Clashers
-- Luuk
-- Elmar
-- Matthijs
-- Wout
+- **Luuk** - TurboPitstopper
+- **Elmar** - TurboScener
+- **Matthijs** - TurboVraag bedenker
+- **Wout** - TurboRacetrack-maker
 
 ## Reviews
 
