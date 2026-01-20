@@ -3,6 +3,9 @@ TurboTaal is geen story-game; er zit geen verhaal in om de speler te trekken. De
 
 Op het startscherm kan je de tutorial aanroepen van Cheeta de Cheeta en Walter, en hierin leggen ze stap voor stap uit wat je moet doen en hoe TurboTaal werkt!
 
+<img width="466" height="237" alt="image" src="https://github.com/user-attachments/assets/ef751c8c-1735-400a-a0ee-6a8b14aeacd7" />
+
+
 # Game Flow
 De speler begint in het startscherm, vanwaar je naar de tutorial, shop, garage of naar de trackselection kunt. Vanuit elke scene kun je door esc te drukken naar een pauzemenu, en weer terug naar het startscherm.
 
