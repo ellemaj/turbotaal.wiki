@@ -7,7 +7,7 @@ Op het startscherm kan je de tutorial aanroepen van Cheeta de Cheeta en Walter, 
 
 
 # Game Flow
-De speler begint in het startscherm, vanwaar je naar de tutorial, shop, garage of naar de trackselection kunt. Vanuit elke scene kun je door esc te drukken naar een pauzemenu, en weer terug naar het startscherm.
+De speler begint in het startscherm, vanwaar je naar de tutorial, shop, garage of naar de trackselection kunt. Vanuit elke racescene kun je door esc te drukken naar een pauzemenu, en weer terug naar het startscherm. Ook is er een pauzeknop op de racetracks, dus kan je via daar ook naar het pauzemenu.
 
 In de tutorial kun je de tutorial doorlopen om daarna weer terug te gaan naar het startscherm.
 In de shop kun je kiezen tussen de skins(de garagescene) of de powerups, waar nog aan gewerkt wordt. In de garage kun je je skin selecteren.
