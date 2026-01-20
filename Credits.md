@@ -9,19 +9,19 @@ TurboTaal​‍​‌‍​‍‌ is het resultaat van een gedeelde passie voor 
 - Vragen gemaakt
 
 ### Elmar _TurboScener_
-- 88 commits, 8.417 ++, 2.806 --
+- 90 commits, 8.466 ++, 2.818 --
 - De basis scene-structuur gemaakt
 - Losse scenes gemaakt (o.a. Finish, Garage, Shop)
 - Gewerkt aan de UI
 - TurboTaal Development Board bijgehouden met alle issues
 
 ### Matthijs _TurboVraag bedenker_
-- 17 commits, 1.240 ++, 279 --
+- 18 commits, 1.252 ++, 288 --
 - Eerste versie van de auto gemaakt
 - Vragen toegevoegd
 
 ### Wout _TurboRacetrack-maker_
-- 16 commits, 2.400 ++, 1.109 --
+- 19 commits, 2.419 ++, 1.125 --
 - Collisions voor de maps en 'anticheat' voor laps (grootste ding)
 - Maps gemaakt m.b.v. van deze tileset: https://www.kenney.nl/assets/road-textures
 
